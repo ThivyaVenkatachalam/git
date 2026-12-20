@@ -1,5 +1,9 @@
 console.log("hello world");
-for(var i=0;i<5;i++)
+for(i=0;i<5;i++)
 {
     console.log(merge );
+}
+for(i=0;i<5;i++)
+{
+    console.log("git merge");
 }
